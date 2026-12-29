@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "Cobro rapido con tarjeta, cambiar de mesa sobre el plano, doble toque al dividir la cuenta, historial de facturacion, copias de seguridad y VeriFactu opcional. Al entrar con el PIN de fabrica habra que cambiarlo.",
-  "pub_date": "2026-12-29T09:57:47.947Z",
+  "version": "0.2.1",
+  "notes": "Las fotos de los platos se ven mas grandes y enteras al tomar el pedido.",
+  "pub_date": "2026-12-29T10:12:19.039Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU2VOZXlXcVZKYjlLdk9BQzdhV0ZTbWRIOExSWE16V05ZSitlbVpoK0pSRFRhWW1vZXZOQ0p2T0h0U1BpNTlUSGM4eHlJbGNONzE0Y21ZZzUvZ1E1elFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM4MjY2CWZpbGU6VG9ybWVsIFBPU18wLjIuMF94NjQtc2V0dXAuZXhlCm9sYzJTL0FIODBWNU5PdkErNThXY3VtS0IwdDhza21IOVBCTnpEWitVYlNsSDVVRXd6UXpKVVl5bFpnWUJyWEFuVXlzR0xad01MUU5MYk82VW5Xa0NRPT0K",
-      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.2.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU1FBMFNxdHVhQXVKMEt6YThSRnFCbG9nR2cvNTd3K0p6ZkFSN3hzU0lJU0pMWkNvRDhmSUtTcUdVMUlXSlVJbWRIYkRXczVpVnBTQ3RvL25TUStpeHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM5MTM4CWZpbGU6VG9ybWVsIFBPU18wLjIuMV94NjQtc2V0dXAuZXhlCjRNSytZRmUyVWhXY1Ywa0Y1NkJocnRDOGRNZnA0anRuc2RMQU82ODBRQjF3NzJYbS9veTFtREtvMjFXU3Y1SHN5cDdvclhIMnBIWjVxdDE0VWhGS0J3PT0K",
+      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.2.1.exe"
     }
   }
 }
