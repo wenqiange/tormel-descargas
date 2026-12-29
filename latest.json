@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
-  "notes": "Las fotos de los platos se ven mas grandes y enteras al tomar el pedido.",
-  "pub_date": "2026-12-29T10:12:19.039Z",
+  "version": "0.2.2",
+  "notes": "El cobro rapido ya no imprime el ticket: cobra con tarjeta y abre el cajon.",
+  "pub_date": "2026-12-29T12:46:34.054Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU1FBMFNxdHVhQXVKMEt6YThSRnFCbG9nR2cvNTd3K0p6ZkFSN3hzU0lJU0pMWkNvRDhmSUtTcUdVMUlXSlVJbWRIYkRXczVpVnBTQ3RvL25TUStpeHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM5MTM4CWZpbGU6VG9ybWVsIFBPU18wLjIuMV94NjQtc2V0dXAuZXhlCjRNSytZRmUyVWhXY1Ywa0Y1NkJocnRDOGRNZnA0anRuc2RMQU82ODBRQjF3NzJYbS9veTFtREtvMjFXU3Y1SHN5cDdvclhIMnBIWjVxdDE0VWhGS0J3PT0K",
-      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.2.1.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU1VJN0oyN0tIV3EzWFI5bVVObGp2c3RDd0drMitTUW1uM0R1Tlk3YUUrK0ZtVkxnNFAzUzNMdXFGdW1PWWp5aGxlRlJlem1sZkJGRVhucEhOZ29wOWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ4MzkzCWZpbGU6VG9ybWVsIFBPU18wLjIuMl94NjQtc2V0dXAuZXhlCi8xT1JST3RTMEswRzdSNUt2WjZzd2FoQTdlMnlpVzJENm10RTl1eHFGdXVGU2xhOU1UWUUxRlE5MmttSVpyYXNnb2tEYklDRndPZTh0RFdjRzZzdkRnPT0K",
+      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.2.2.exe"
     }
   }
 }
