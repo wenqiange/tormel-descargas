@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
-  "notes": "Teclado de números siempre a la vista en el pedido: escribe la cantidad y toca el producto. Botón «Vaciar» para borrar toda la cuenta. Categorías y productos más claros. Ventas y Caja ya descuentan lo anulado y lo devuelto. Facturas en PDF corregidas y aviso si falta el NIF del bar.",
-  "pub_date": "2026-12-30T17:33:52.044Z",
+  "version": "0.4.0",
+  "notes": "Tormel pasa a funcionar con licencia. Tienes 30 días de prueba desde esta actualización: pega tu clave en Ajustes, en «Licencia». Sin clave, al acabar la prueba no se pueden abrir mesas nuevas; sí cobrar las abiertas, cerrar la caja y ver las ventas.",
+  "pub_date": "2026-12-30T17:52:01.416Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU1MvVmNHd016MkdCOGtyRmxJcnNhWlUvZXQzbjBHamhKUlo0VkxEelRoMGFUN05hZW8vUDdzR3JmUHNWVkJTY21aWktHRTJlSzJDQmZybzcvMys0ZndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyMDMxCWZpbGU6VG9ybWVsIFBPU18wLjMuMF94NjQtc2V0dXAuZXhlCkppRVdQY0ZPejlvTEV5K0NZMFFSdmNhTzBBOTBIRm5SSlV6YUZKTStMOUlEU0VLeVkvZnVYZjE4cTQ1UXVWT2JXTlNpNk1nVDRYZTBMVldKb3UzYkJnPT0K",
-      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.3.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU2R5Q0E3VVNRaEVwazdpWXlKQWo0TzRQM3BOOVRqZGMxSUtZWDdFcy9MZlZzK3E0Uzl1K21FQzlxTWFmTmZ6bzQxUElldmJEaU1zUGcrOTM1VlJNQVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUzMTIwCWZpbGU6VG9ybWVsIFBPU18wLjQuMF94NjQtc2V0dXAuZXhlCmt6K29YdGlCSGgyZG9HN2pISEV2SndaZTZQRlVsVkRmWm02dktwZTE3N3pOZU1JNlRwR2duMkJZNFBoMEZ1Z250Ly94eUVYb21ZeFpLYW5WcTRFRkF3PT0K",
+      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.4.0.exe"
     }
   }
 }
