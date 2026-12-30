@@ -1,11 +1,11 @@
 {
-  "version": "0.2.3",
-  "notes": "Ticket nuevo con el nombre del bar en grande, cifras mas grandes, zona y mesa. Papel de 58 u 80 mm en Ajustes. ID de producto para buscar. Caben mas productos por pantalla. Sin suplemento automatico de terraza.",
-  "pub_date": "2026-12-29T15:44:50.605Z",
+  "version": "0.3.0",
+  "notes": "Teclado de números siempre a la vista en el pedido: escribe la cantidad y toca el producto. Botón «Vaciar» para borrar toda la cuenta. Categorías y productos más claros. Ventas y Caja ya descuentan lo anulado y lo devuelto. Facturas en PDF corregidas y aviso si falta el NIF del bar.",
+  "pub_date": "2026-12-30T17:33:52.044Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU1V3SXpVZUdHU2cxMWRqMjVDOWtuRkZ0R09wT2t5RlpvSjhMN3FPc1ZsTVpHb1VTZnZFd3RPbjgxSFJTTk55aXFaUU9TWFNJaGxxQ01OTXFGMno0K0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTU5MDkwCWZpbGU6VG9ybWVsIFBPU18wLjIuM194NjQtc2V0dXAuZXhlCmN5cXJpb21XNTYrSGs0NitwQjVYRGg4K3Vpa3VWd3FoakpMZ3hMMVpNN1JWK3BTOU9FRFpTbmR1eVFONWFUZkk2bFRHV1dYdmhXaDdPbDNDaFBLTEFRPT0K",
-      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.2.3.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU1MvVmNHd016MkdCOGtyRmxJcnNhWlUvZXQzbjBHamhKUlo0VkxEelRoMGFUN05hZW8vUDdzR3JmUHNWVkJTY21aWktHRTJlSzJDQmZybzcvMys0ZndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyMDMxCWZpbGU6VG9ybWVsIFBPU18wLjMuMF94NjQtc2V0dXAuZXhlCkppRVdQY0ZPejlvTEV5K0NZMFFSdmNhTzBBOTBIRm5SSlV6YUZKTStMOUlEU0VLeVkvZnVYZjE4cTQ1UXVWT2JXTlNpNk1nVDRYZTBMVldKb3UzYkJnPT0K",
+      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.3.0.exe"
     }
   }
 }

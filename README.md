@@ -2,10 +2,10 @@
 
 El programa de caja para bares, para Windows.
 
-**[Descargar Tormel 0.2.3](https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.2.3.exe)**
+**[Descargar Tormel 0.3.0](https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.3.0.exe)**
 
 Si ya lo tienes instalado, se avisa dentro del programa cuando hay una versión nueva.
 
-## Novedades de la 0.2.3
+## Novedades de la 0.3.0
 
-Ticket nuevo con el nombre del bar en grande, cifras mas grandes, zona y mesa. Papel de 58 u 80 mm en Ajustes. ID de producto para buscar. Caben mas productos por pantalla. Sin suplemento automatico de terraza.
+Teclado de números siempre a la vista en el pedido: escribe la cantidad y toca el producto. Botón «Vaciar» para borrar toda la cuenta. Categorías y productos más claros. Ventas y Caja ya descuentan lo anulado y lo devuelto. Facturas en PDF corregidas y aviso si falta el NIF del bar.
