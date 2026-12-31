@@ -1,11 +1,11 @@
 {
-  "version": "0.4.0",
-  "notes": "Tormel pasa a funcionar con licencia. Tienes 30 días de prueba desde esta actualización: pega tu clave en Ajustes, en «Licencia». Sin clave, al acabar la prueba no se pueden abrir mesas nuevas; sí cobrar las abiertas, cerrar la caja y ver las ventas.",
-  "pub_date": "2026-12-30T17:52:01.416Z",
+  "version": "0.4.1",
+  "notes": "VeriFactu: corrige la hora que hacía que la AEAT rechazara las facturas (error 1244) y el botón «Subsanar». Para recuperar una factura rechazada, pulsa «Subsanar» (si fue por el NIF del cliente, corrige antes su ficha). Productos: ya puedes cambiar el orden de las categorías con «Editar».",
+  "pub_date": "2026-12-31T17:59:21.110Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU2R5Q0E3VVNRaEVwazdpWXlKQWo0TzRQM3BOOVRqZGMxSUtZWDdFcy9MZlZzK3E0Uzl1K21FQzlxTWFmTmZ6bzQxUElldmJEaU1zUGcrOTM1VlJNQVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUzMTIwCWZpbGU6VG9ybWVsIFBPU18wLjQuMF94NjQtc2V0dXAuZXhlCmt6K29YdGlCSGgyZG9HN2pISEV2SndaZTZQRlVsVkRmWm02dktwZTE3N3pOZU1JNlRwR2duMkJZNFBoMEZ1Z250Ly94eUVYb21ZeFpLYW5WcTRFRkF3PT0K",
-      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.4.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU2RZQXhiaVM3SmN1SDNFOEhQK2wyd2gvZ1pUejNkdzdQM0xCOE1MS1V3dXBTdSsyYnFlak1qOWJXOEY4WHhleC9FRnloU3dOeFJUeHIxRFVuR3FLTFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzM5OTYwCWZpbGU6VG9ybWVsIFBPU18wLjQuMV94NjQtc2V0dXAuZXhlCldnT28yM2Nybit1MTl0NFV0UmZqcC9LWmh2VTIwdmw2UkdVWktLL3g3STc2c0x0ZDdVVU9Ka3pXNzNaVGJybG8xV2dtSDFlMVJYOWFGZnpwR3F5a0NRPT0K",
+      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.4.1.exe"
     }
   }
 }
