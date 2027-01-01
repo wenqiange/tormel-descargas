@@ -1,11 +1,11 @@
 {
-  "version": "0.4.1",
-  "notes": "VeriFactu: corrige la hora que hacía que la AEAT rechazara las facturas (error 1244) y el botón «Subsanar». Para recuperar una factura rechazada, pulsa «Subsanar» (si fue por el NIF del cliente, corrige antes su ficha). Productos: ya puedes cambiar el orden de las categorías con «Editar».",
-  "pub_date": "2026-12-31T17:59:21.110Z",
+  "version": "0.4.2",
+  "notes": "Al cobrar en efectivo se abre la caja. Dentro de la mesa hay un botón «Abrir cajón».",
+  "pub_date": "2027-01-01T18:26:14.827Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU2RZQXhiaVM3SmN1SDNFOEhQK2wyd2gvZ1pUejNkdzdQM0xCOE1MS1V3dXBTdSsyYnFlak1qOWJXOEY4WHhleC9FRnloU3dOeFJUeHIxRFVuR3FLTFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzM5OTYwCWZpbGU6VG9ybWVsIFBPU18wLjQuMV94NjQtc2V0dXAuZXhlCldnT28yM2Nybit1MTl0NFV0UmZqcC9LWmh2VTIwdmw2UkdVWktLL3g3STc2c0x0ZDdVVU9Ka3pXNzNaVGJybG8xV2dtSDFlMVJYOWFGZnpwR3F5a0NRPT0K",
-      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.4.1.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGhoeTNBS1pxU1Z2OHVqSVo3cHF2aVo3YW5GVG1Hb0E4aTZyR3VIUHhZUHR4bVpyYkNyTDdleWpBUnQ3cUFGNE9TY1pGVmk4TEM3bmxjMnVlTTZ1TGdFVjZNY1d4QlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI3OTc0CWZpbGU6VG9ybWVsIFBPU18wLjQuMl94NjQtc2V0dXAuZXhlCmpUZjdod2E3bzFWbHZxaG1lbDBDZDAwSndTNlBBQnpQYldidmhCdURvLzY1UnpJTlI5MmZ2MjdpdHJjOEdVUW9BR0RWR294dnNMZklvbG5iRHZSRkRBPT0K",
+      "url": "https://raw.githubusercontent.com/wenqiange/tormel-descargas/main/versiones/Tormel_POS_0.4.2.exe"
     }
   }
 }
